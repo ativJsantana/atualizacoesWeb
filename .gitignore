@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+local/
+snapshot*.json
+*credentials*.json
+*service_account*.json
+*.pem
+*.key
+*.log
+*.zip
